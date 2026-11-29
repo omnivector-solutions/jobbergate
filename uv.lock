@@ -1356,7 +1356,7 @@ requires-dist = [
     { name = "pydantic", extras = ["email"], specifier = ">=2.14.2" },
     { name = "pydantic-settings", specifier = ">=2.14.2" },
     { name = "python-dotenv", specifier = ">=1.2.1" },
-    { name = "sentry-sdk", specifier = ">=2.65.0" },
+    { name = "sentry-sdk", specifier = ">=2.65.0,<3" },
     { name = "types-ldap3", specifier = ">=2.9.13.14" },
 ]
 
@@ -1465,7 +1465,7 @@ requires-dist = [
     { name = "python-multipart", specifier = ">=0.0.20,<0.0.33" },
     { name = "pyyaml", specifier = ">=6.0.3" },
     { name = "sendgrid", specifier = ">=6.12.5" },
-    { name = "sentry-sdk", specifier = ">=2.65.0" },
+    { name = "sentry-sdk", specifier = ">=2.65.0,<3" },
     { name = "snick", specifier = ">=2.2.0" },
     { name = "sqlalchemy", specifier = ">=2.0.45" },
     { name = "uvicorn", specifier = ">=0.38.0" },

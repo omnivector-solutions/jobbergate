@@ -78,7 +78,7 @@ def handle_abort(func):
                     logger.error(f"Original exception: {err.original_error}")
 
                 if settings.SENTRY_DSN:
-                    with sentry_sdk.push_scope() as scope:
+                    with sentry_sdk.new_scope() as scope:
                         if isinstance(err.sentry_context, dict):
                             scope.set_context(key="runtime", value=err.sentry_context)
                         sentry_sdk.capture_exception(err.original_error if err.original_error is not None else err)
